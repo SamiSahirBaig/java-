@@ -6,6 +6,8 @@ public class sami {
     System.out.println(++ch);
     System.out.println(num+=1);
     System.out.println(num++);
+    System.out.println("Hello, My World!");
+
 
 }
 }
